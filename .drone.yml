@@ -20,7 +20,7 @@ steps:
   # イメージを push する先がまだないので、ビルドが通ることだけを確認する。
   # シークレットは参照しない。
   - name: build
-    image: gcr.io/kaniko-project/executor:debug
+    image: gcr.io/kaniko-project/executor:v1.24.0-debug
     commands:
       - |
         /kaniko/executor \
